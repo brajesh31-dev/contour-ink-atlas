@@ -43,7 +43,15 @@ npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund pl
 CHROMIUM_PATH=/path/to/chrome npm run test:browser
 ```
 
-Pages verifies Node and actual Chromium before deployment. The pinned CodeQL workflow scans JavaScript and Actions with full extractor opt-in. Actual final hosted results must be observed independently of source preparation.
+Pages verifies Node and actual Chromium before deployment. The pinned CodeQL workflow scans JavaScript and Actions with full extractor opt-in. The observed hosted and independent replay results are recorded below.
+
+## Verified deployment (2026-12-29)
+
+The original exact 36-file source commit [8bd5b1b](https://github.com/brajesh31-dev/contour-ink-atlas/commit/8bd5b1bae483b88c9d7e76eabf057888e3ff2913) passed [Pages 52518518427](https://github.com/brajesh31-dev/contour-ink-atlas/actions/runs/52518518427): both Node suites, the actual Chromium suite at eight viewport/motion combinations, artifact and deployment. [CodeQL 52518518564](https://github.com/brajesh31-dev/contour-ink-atlas/actions/runs/52518518564) passed both analyses; logs confirm 4/4 JavaScript and 2/2 Actions files extracted, with results uploaded. The original six-route sitemap was validated against the six canonical pages. A separate independent affine level and boundary verification checked 194 settings, 668 nondegenerate line segments and 8,256 assertions, with maximum numeric deviation approximately 3.55×10⁻¹⁵.
+
+Independent live replay verified Basin/3.5 has 18 actual SVG lines, 25 sample circles, length 8.7362 and first line (200,80)→(170,90). Keyboard End changed the draft while leaving applied lines unchanged; Apply Basin/7.5 gave 6 lines, length 0.9521 and first SVG line (200,186.6667)→(192,192). Undo restored the earlier state, native field and keyboard Home then Apply Saddle/0.5 gave 2 pieces, length 0.7071 and first SVG line (340,40)→(360,60). Reset restored Basin/3.5 and disabled Undo. All four archive illustrations loaded, and Islands/3.5 opened with 24 lines, 25 sample points, length 16.7975 and first SVG line (120,60)→(75,75). No desktop document overflow or app-origin errors were observed in the separate replay.
+
+At that checkpoint GitHub showed zero open code scanning, dependency vulnerability, malware and secret scanning alerts, only main and no open pull requests or issues. The dated evidence covers the synthetic piecewise-linear artwork, not geographic mapping, real-world geometry or blanket security/accessibility claims.
 
 ## Provenance
 The public official Framer [Creative2tudio](https://www.framer.com/marketplace/templates/creative2tudio/) listing informed only a broad editorial portfolio hierarchy. The independent source, original SVG prints and fictional studio copy do not copy any Framer source, exact layout, text, imagery or external fonts. No real clients, geographic datasets, audio, licensing grant, release or registry package are included.
