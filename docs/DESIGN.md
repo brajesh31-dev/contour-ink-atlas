@@ -1,0 +1,4 @@
+# Editorial print language
+Warm ivory, moss-black and vermilion evoke ink on paper without borrowing a real map or print design. Original cover and four different SVG pieces are generated from the artificial lattice at eight levels; all art is explicitly drawn as vector segments. A generous asymmetric headline separates the graphic field from its fictional studio statement. The archive presents distinct original studies.
+The workbench uses an actual grid of sample dots and labels, faint fixed diagonal guides, exact colored level lines and an adjacent integer sample table on wide screens; these stack at mobile widths. A compact receipt shows number of pieces, total length and first endpoint tuple. Nothing depends on visual color alone.
+The public Framer Creative2tudio listing was a broad editorial hierarchy reference only. No external art, text or code is embedded.
