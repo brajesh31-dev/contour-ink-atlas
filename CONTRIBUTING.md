@@ -1,0 +1,2 @@
+# Contributing
+Keep the concept an artificial scalar print. Do not add real map records, environmental data, geographic routes, optical/physical engineering or copied assets. Changes to geometry must preserve explicit triangulation, half-integer levels and independent plane-oracle verification. Update actual browser endpoint and receipt assertions when behavior changes. Preserve native controls and transparent limitations. Run Node and hosted-style browser tests before proposing changes. No release or license authority is implied.
