@@ -1,0 +1,2 @@
+# Security
+The browser reads only bounded controls and an allowlisted synthetic study key. The SVG renderer creates namespace-specific elements and sets explicit numeric attributes; text uses textContent. No data collection, external runtime request, secret, account, upload or persistence exists. Report reproducible concerns through the repository security option if available or a minimal issue without sensitive details; include commit, browser and synthetic state. Test tooling is pinned and Pages permissions scoped. CodeQL does not imply exhaustive security.
