@@ -1,0 +1,2 @@
+# Original work and scope
+Contour Ink Atlas is fictional. All code, vector plates and editorial text were authored independently. Official Framer Creative2tudio marketplace listing informed broad studio hierarchy, not source/assets/text or exact composition. The site includes no external font files, real maps, geographic records, commercial client claims, transactions, audio, license grant, release or package publication.
