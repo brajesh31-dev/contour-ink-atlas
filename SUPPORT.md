@@ -1,0 +1,2 @@
+# Support
+To report inconsistent geometry include the artificial field, applied level, expected triangle endpoints and observed count or total length. For layout include viewport and motion preference. Search issues before reporting; use Discussions if available for editorial questions. Do not include private records or real coordinates. This is a fictional print experiment with no geographic or professional service claims.
